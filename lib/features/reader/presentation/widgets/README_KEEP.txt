@@ -1,0 +1,1 @@
+This file ensures the widgets directory is committed even if empty by Git in some contexts.
